@@ -1,0 +1,1432 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Jesper" at "2026-12-05T19:44:32.1930791Z"
+Built from '6000.4/staging' branch; Version is '6000.4.4f1 (360f97ecca93) revision 3542935'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'en' Physical Memory: 32189 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-05T19:44:32Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 23568, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              fa5b186c7d7446e998c9b9dbb1d2c02e
+  Correlation Id:          fe8829c75356015086e9339398b8d75b
+  External correlation Id: 8881268980883920289
+  Machine Id:              XTRYoTW2D5u0SuupbnynvaYkBFA=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Jesper" (connect: 0.00s, validation: 0.00s, handshake: 0.08s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Jesper-notifications" at "2026-12-05T19:44:32.2729587Z"
+[Licensing::Module] Licensing Background thread has ended after 0.08s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.4.4f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+C:/Users/Jesper/Projects/RunLeft/New Unity Project
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+50660
+-licensingIpc
+LicenseClient-Jesper
+-force-d3d12
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/Jesper/Projects/RunLeft/New Unity Project
+C:/Users/Jesper/Projects/RunLeft/New Unity Project
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [18888]  Target information:
+
+Player connection [18888]  * "[IP] 192.168.1.76 [Port] 0 [Flags] 2 [Guid] 1973216386 [EditorId] 1973216386 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-BK9NEM2N) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [18888] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [18888] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 3.37 ms, found 0 plugins.
+Initialize engine version: 6000.4.4f1 (360f97ecca93)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.4.4f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Jesper/Projects/RunLeft/New Unity Project/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        Intel(R) Arc(TM) 140T GPU (16GB) (ID=0x7d51)
+    Vendor:          Intel
+    VRAM:            18347 MB
+    App VRAM Budget: 17579 MB
+    Driver:          32.0.101.8132
+    Unified Memory Architecture
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.4.4f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.4.4f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.4.4f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56808
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.4f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.4f1/Editor/Data/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.4f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.005305 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.318 seconds
+Domain Reload Profiling: 740ms
+	BeginReloadAssembly (142ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (71ms)
+	LoadAllAssembliesAndSetupDomain (171ms)
+		LoadAssemblies (138ms)
+		AnalyzeDomain (161ms)
+			TypeCache.Refresh (160ms)
+				TypeCache.ScanAssembly (147ms)
+	FinalizeReload (319ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (41ms)
+			BeforeProcessingInitializeOnLoad (68ms)
+			ProcessInitializeOnLoadAttributes (87ms)
+			ProcessInitializeOnLoadMethodAttributes (71ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2382375-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-Editor.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp.dll at Library/ScriptAssemblies/Assembly-CSharp.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Refreshing native plugins compatible for Editor in 2.77 ms, found 0 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.284 seconds
+Domain Reload Profiling: 651ms
+	BeginReloadAssembly (173ms)
+		DisableScriptedObjects (4ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (48ms)
+	LoadAllAssembliesAndSetupDomain (105ms)
+		LoadAssemblies (194ms)
+		AnalyzeDomain (11ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (4ms)
+	FinalizeReload (286ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (80ms)
+			ProcessInitializeOnLoadAttributes (65ms)
+			ProcessInitializeOnLoadMethodAttributes (35ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 2.78 ms, found 0 plugins.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 323 unused Assets / (56.0 KB). Loaded Objects now: 908.
+Memory consumption went from 68.5 MB to 68.4 MB.
+Total: 2.802500 ms (FindLiveObjects: 0.072900 ms CreateObjectMapping: 0.017400 ms MarkObjects: 2.561700 ms  DeleteObjects: 0.148600 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 2626.994787 seconds.
+  path: Assets/Scripts/PandaHandler.cs
+  importAddress: Guid(eb95654a37257cf4794c24c43b2b940d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/PandaHandler.cs using Guid(eb95654a37257cf4794c24c43b2b940d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4e999c1979bdaf7464b1755f27a7f985') in 0.0910105 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3df98bb451f8bf0fc0dbe801a85977c9 DependenciesID=58c162a9a473053f30947033a53c363b StaticDependenciesID=40fe3c12e393a14368005fc351659778 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000124 seconds.
+  path: Assets/Animations/Game Canvas.controller
+  importAddress: Guid(9944e057eb17fe544b89112238ef0613) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Animations/Game Canvas.controller using Guid(9944e057eb17fe544b89112238ef0613) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '411b5a0c1baffe4bda34ee88350eeee0') in 0.0104816 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=53d22d7ea07bc7c3d97434109f3b44e6 DependenciesID=3aa69726e51d14c861dc42d507282598 StaticDependenciesID=09473339ec97da3e92d8d5f98a67e914 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Animations/Flash.controller
+  importAddress: Guid(3fddd4593e12abc4f9568f38e2aa6759) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Animations/Flash.controller using Guid(3fddd4593e12abc4f9568f38e2aa6759) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '615fb6f317ffc7c5f3ff44cdd11e4f68') in 0.005762 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b3b71035faf763fa70ae25d91cf4bcde DependenciesID=63f239e3545e90f78359d8a863f08e9b StaticDependenciesID=042732c5d8fd0a8fa017cc4ec0a22e15 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Plugins/LeanTween.cs
+  importAddress: Guid(9c2f4b27196f84954b44753aaac214bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/LeanTween.cs using Guid(9c2f4b27196f84954b44753aaac214bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '235e450417dba5237446348548e28cf4') in 0.0055123 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=739806ac35e91b30b204d2c0ddbd6d51 DependenciesID=cebe12fd9d4ffc3df718b39b3259a093 StaticDependenciesID=b333e90a48b983c1b85fff513bf0f81f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000091 seconds.
+  path: Assets/GooglePlayGames/Editor/CocoaPodHelper.cs
+  importAddress: Guid(50626cc4b7d6e402b8e670e53cee1cfe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Editor/CocoaPodHelper.cs using Guid(50626cc4b7d6e402b8e670e53cee1cfe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ec9a7c5d26356c5d787574739767b2da') in 0.0045929 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=18963687a0924bd7a1b9c8b9176e51a0 DependenciesID=a3eb0e8dd5e0537cb288a1f1b0416388 StaticDependenciesID=8e649027b59c48a8383a4071fbdb452f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Plugins/LeanAudio.cs
+  importAddress: Guid(52e41e970d9353942b27458440bec9eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/LeanAudio.cs using Guid(52e41e970d9353942b27458440bec9eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '05d26f3129232620ebeb1288523ec636') in 0.004991 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8dc3ea855bf59236eda4705fefa39241 DependenciesID=4daaec1f7342b619abe88be4ac0ac7f0 StaticDependenciesID=fc59ef96ce233d97119795c6fe919382 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/GooglePlayGames/BasicApi/LeaderboardScoreData.cs
+  importAddress: Guid(8e369c64e8c9f4571a8847f37848c37e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/BasicApi/LeaderboardScoreData.cs using Guid(8e369c64e8c9f4571a8847f37848c37e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bef0aa58e70534c0371170be22a0dd05') in 0.0048061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9199190e4ed0fac1848b9753d3cc2f51 DependenciesID=40ab2b501c98cad5ee7d15c143f0f1b6 StaticDependenciesID=e507f5d543a8ce42aed40cde6633ff5e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/Gamestrap UI/Prefabs/ToggleRadio.prefab
+  importAddress: Guid(df1b4b14fe7235347887d775997f5326) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Prefabs/ToggleRadio.prefab using Guid(df1b4b14fe7235347887d775997f5326) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8514ea715a0d3d7a5e0db93c324318f7') in 0.0228309 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6fe303e009be4bb03364e858d456027 DependenciesID=b56953f95ebbb7f3cae23c7b13fbff79 StaticDependenciesID=d83a1609087e7bb7f752d3fe5c56d5ea 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/GooglePlayGames/Editor/GPGSUpgrader.cs
+  importAddress: Guid(357a64420a0c44b61a0ed7ca22c7f10f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Editor/GPGSUpgrader.cs using Guid(357a64420a0c44b61a0ed7ca22c7f10f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4a7b2ddca51318894162ac4f92df45e3') in 0.0050519 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b324b2a02b9654a7c354f31e76fd815f DependenciesID=640fbf816a83871e419332171e72597a StaticDependenciesID=fad9946f275b908d6a1d908ad9dba423 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/GooglePlayGames/BasicApi/CommonTypes.cs
+  importAddress: Guid(1c5d1cb1974d14c0c8b32fcf00089556) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/BasicApi/CommonTypes.cs using Guid(1c5d1cb1974d14c0c8b32fcf00089556) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '245c899d41d9a4dc522d6a403abea8a5') in 0.003834 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d87045bcde99c2f93ff9fe23c3cd52b DependenciesID=b7c414e8f973449727ac706f29e6d66d StaticDependenciesID=2b2a8698a91ada4d592d6969f91aab65 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Images/run-left-1080-1920.png
+  importAddress: Guid(88f31081ed034a34bad50a2e061f3318) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Images/run-left-1080-1920.png using Guid(88f31081ed034a34bad50a2e061f3318) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd1d58ebe73fe22e99cbadb967e42a718') in 0.0625595 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a5386962ae174bfa2a8353b673699000 DependenciesID=cf2e0f9d7c3978d413fb6af5ac09ef27 StaticDependenciesID=68de596b9cc43359f5741da6c5e07a36 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Scripts/GameOverZone.cs
+  importAddress: Guid(66b4596ba361f954f907aef5506c0387) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/GameOverZone.cs using Guid(66b4596ba361f954f907aef5506c0387) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ead272163a12033af6e40da979f425a0') in 0.0049761 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d45437b49ec65c8972e78e0ad3d839eb DependenciesID=1613b1033dd03cb121a81e0106f7799b StaticDependenciesID=2ef7ebab1cee53522b460833d96f2d69 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/Scripts/Trophy.cs
+  importAddress: Guid(9b5247998b59403488f9057805b2ab15) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Trophy.cs using Guid(9b5247998b59403488f9057805b2ab15) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'eb040d93076468eb4a98b8d5cd64b67f') in 0.00454 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ee7d1e07fc3686a63bbc76ba4b0cf0f0 DependenciesID=b02844fa9e11ca74660621d346656d03 StaticDependenciesID=9993469e0dffd644831d7ec8f093887f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000081 seconds.
+  path: Assets/Images/panda_5.controller
+  importAddress: Guid(ab04f73538bae9243b1f0005db88a200) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Images/panda_5.controller using Guid(ab04f73538bae9243b1f0005db88a200) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd64d6704b78079e9ec7e7ef86ba3e72a') in 0.0077809 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a4bf6e94eb538b177bc2b167006afb33 DependenciesID=da33557b3436a4fc4c6dff2a2bfe8912 StaticDependenciesID=3a16556318cb0c20cd12730b66d3f114 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Prefabs/Play Button.prefab
+  importAddress: Guid(0b285ee7bd7003e4c98099474fb19300) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Play Button.prefab using Guid(0b285ee7bd7003e4c98099474fb19300) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0c1ca47768aafd5daeeb8c3cd45719ce') in 0.0062933 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=806fa785292dc3961ad4ae11dd077eec DependenciesID=d5339ebc220b3867954f717695256d78 StaticDependenciesID=b0b6dce2f206d9ea7e7a4648b0cc3a2f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 13
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/GooglePlayGames/Editor/JarResolverLib.dll
+  importAddress: Guid(c7decf1e150c040f3a1145132038b876) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Editor/JarResolverLib.dll using Guid(c7decf1e150c040f3a1145132038b876) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '47e3d55ccdece0bad5eae4ef7b7425f1') in 0.005793 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a0d4f3fc9ad95356ce0178eab0f7a3e7 DependenciesID=d66d60501f6b74d8db442b614968d2c7 StaticDependenciesID=c6d3af19a57ef617e74ffe001589d810 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000124 seconds.
+  path: Assets/Gamestrap UI/Editor/GamestrapHelper.cs
+  importAddress: Guid(d34f4c042b92e884d9ae4e172834261b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Editor/GamestrapHelper.cs using Guid(d34f4c042b92e884d9ae4e172834261b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'df99464e39925698ae7cd51594672982') in 0.0038591 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=99260507d8870fbc4ffbefd2284ed61c DependenciesID=eba1d00aaa3d29084fcd958e837c882a StaticDependenciesID=0a10173002c27817e816861da6cf88ae 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/Scenes/MenuScene.unity
+  importAddress: Guid(1abb7f9a4cfb3b54f8d730429a7c9237) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scenes/MenuScene.unity using Guid(1abb7f9a4cfb3b54f8d730429a7c9237) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e9fb0246023298812df885e6d5f65a8c') in 0.0074181 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eacbbce1d7855bf4e917cd9970aa6b8e DependenciesID=8309c2cc5e27e72c59f338ddc731ff40 StaticDependenciesID=b520c7666ae22a15b04d770f00d2bd9f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/Gamestrap UI/Graphics/gamestrap-h.png
+  importAddress: Guid(cfdc16dfa1b5e754881471b95c86132c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/gamestrap-h.png using Guid(cfdc16dfa1b5e754881471b95c86132c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ec2b83afc55649d884cb759eb73b65a5') in 0.0148146 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c1c77b76cde1fa6d955c636993cc67ca DependenciesID=2ba30bda9de59422484d875f280263cb StaticDependenciesID=575a729ec85f2add1e1a04fda8b0718e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Fonts/Chalet Tokyo.otf
+  importAddress: Guid(a24072d6b01bc384f96fec5be2a97ea0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Fonts/Chalet Tokyo.otf using Guid(a24072d6b01bc384f96fec5be2a97ea0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fa2665157c2c265a7dddd32a9e185ba1') in 0.0164917 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=292fea24aa9bf01ec983ee9a45f1d1f2 DependenciesID=d76a415a0f9e4712d2f20189c8c57c49 StaticDependenciesID=60f30990b8ed27ff40e0befeaa5e1ffb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/GooglePlayGames/Editor/template-AndroidManifest.txt
+  importAddress: Guid(0e1f3c150256848b1ba98702cfb71220) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Editor/template-AndroidManifest.txt using Guid(0e1f3c150256848b1ba98702cfb71220) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b01e663cdcc9125b497ae5d89918898c') in 0.0044053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e2692f54c4e916f748eb76fa5e5342f DependenciesID=9bbebbc9fc975c23848f9617937bd154 StaticDependenciesID=5a790c63aa7f5f642db5411722d21cdb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Prefabs/Panda.prefab
+  importAddress: Guid(4116587dfc1adbe4c806a978ee8913aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Prefabs/Panda.prefab using Guid(4116587dfc1adbe4c806a978ee8913aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1653d9782eef31c40c6613916a8eb074') in 0.0299638 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2037bb6f21310af1af37fdee4b6503eb DependenciesID=ea151e1f30ba3e3f1318ff106a2172d5 StaticDependenciesID=ceca7d26ecb95f8eb48b62b5b51e6e51 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.275960 seconds.
+  path: Assets/GooglePlayGames/ISocialPlatform/PlayGamesAchievement.cs
+  importAddress: Guid(e5354c32a5dc64372ba5102f7f787adf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/ISocialPlatform/PlayGamesAchievement.cs using Guid(e5354c32a5dc64372ba5102f7f787adf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6149dfcdf52a1b4cc831a8d5b711fe54') in 0.0044518 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d6b3268952d0ffe73b65512984c89cec DependenciesID=6d497d7c01b29e28345728446d2460da StaticDependenciesID=b79356f627e728c7ab93d09ce7f93e44 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Gamestrap UI/Graphics/Borders/Border 45cut sm.psd
+  importAddress: Guid(c6650e0d6495aea42802c5f7e6f3582f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Borders/Border 45cut sm.psd using Guid(c6650e0d6495aea42802c5f7e6f3582f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8346a1eba329486b7051753ed6b8c923') in 0.0109796 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e6cf30ff755eff9ba2a2924964cdcc06 DependenciesID=ddd6306d1e732715e7f32ccf3733103b StaticDependenciesID=3dd2b382b59862acc1ebd344321aee03 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Gamestrap UI/Graphics/Borders/Border Circlecut lg sided.psd
+  importAddress: Guid(c0f3ce1d53d22644e9638ca86fc2e46a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Borders/Border Circlecut lg sided.psd using Guid(c0f3ce1d53d22644e9638ca86fc2e46a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fe110308138ec66e23dcf68bed4688d5') in 0.0116497 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8271617af91e0c53cbb425bbe49fd296 DependenciesID=0a450b4a84c8ec74de8b326d786cf144 StaticDependenciesID=58ae09f089daf0c63593a553bd6f6e08 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Plugins/iOS/GPGSAppController.mm
+  importAddress: Guid(02db2608742a147c1a6b058913219a4a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/iOS/GPGSAppController.mm using Guid(02db2608742a147c1a6b058913219a4a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7b70dd7aa33507db68c10b70ef223f22') in 0.0054858 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a0b81b07786000abb777261e6c2fa36f DependenciesID=38f2571d6600778565f8c6ad0b50eabc StaticDependenciesID=d52d79589c7ab6989c2362c393da9e1c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/Gamestrap UI/Fonts/ubuntu/UBUNTU FONT LICENCE.txt
+  importAddress: Guid(03cdd700cef95bb42803ed018562c793) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Fonts/ubuntu/UBUNTU FONT LICENCE.txt using Guid(03cdd700cef95bb42803ed018562c793) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'eab9f2a44507f51f763bf5785441c9ca') in 0.0044127 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d392458cb6f358449862620b44e7088e DependenciesID=1eab7bc3f20b94eb456c88e297357171 StaticDependenciesID=370ffa3dee01a86979f16af42ba59e7b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000127 seconds.
+  path: Assets/GooglePlayGames/OurUtils/Misc.cs
+  importAddress: Guid(ee52269f55933442fa5ea52e688ebec2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/OurUtils/Misc.cs using Guid(ee52269f55933442fa5ea52e688ebec2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f25d6ce3a3c7e7054951a9c50e7f6619') in 0.0046604 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eda379017829eb942c1eabdfa72bc858 DependenciesID=41b922e319e653757780f68dd7eb0d01 StaticDependenciesID=27090edcd756e4a05474a624d4bef63e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/Gamestrap UI/Graphics/Borders/Border 2-Slice Pointy.psd
+  importAddress: Guid(8a0543160c2f21d4eb87531958766bf5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Borders/Border 2-Slice Pointy.psd using Guid(8a0543160c2f21d4eb87531958766bf5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4d59ba21a5e9db8b89f69dbb01d40d23') in 0.0112549 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f4d899949f639e0a13dc3d60b6ca6624 DependenciesID=b91fdaedfa28d2e3dab43556de2e566d StaticDependenciesID=400acfd54cb32bd3817d9bf002a46f89 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Plugins/Android/appcompat-v7-23.1.1.aar
+  importAddress: Guid(e173278db1ddc440b943767e05ebb82f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/Android/appcompat-v7-23.1.1.aar using Guid(e173278db1ddc440b943767e05ebb82f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7a697db5f0fad02fdf07e7af1effd759') in 0.0061743 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3b1863378e318abe0185e67f5eb5e3a5 DependenciesID=cd04a15e0deefcdfc073d54036dd7d49 StaticDependenciesID=937622f9d6d8b536551c3ea4eca82877 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Plugins/Android/support-annotations-23.1.1.jar
+  importAddress: Guid(bb0be424d9a6c42b2a5e7dfee2ee44a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/Android/support-annotations-23.1.1.jar using Guid(bb0be424d9a6c42b2a5e7dfee2ee44a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f1f40c93c23f06acf4b3b721cd6cea6b') in 0.0052423 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07a15b5204ba8154399653021a5a7b79 DependenciesID=86e3c9e549066a244fa101be0d8d120a StaticDependenciesID=6002aa0ec721100ac46a97de8728df3b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/Gamestrap UI/Graphics/Borders/Border Circledouble sm.psd
+  importAddress: Guid(b0687463dfef1434fb05b8aebf20288a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Borders/Border Circledouble sm.psd using Guid(b0687463dfef1434fb05b8aebf20288a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7c8eff20cdd8f45dbb5e3c79a2467aa3') in 0.0095988 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9974cc76f3e2f0a017206f96b20f43f3 DependenciesID=f7b09d08ce454dd55a7934e616bdcd4b StaticDependenciesID=b2b374b2cc69dc1735ca99b6556f3fe9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Images/google/games_leaderboards_white.png
+  importAddress: Guid(75263024e8131ee42b20cb4a94065fd2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Images/google/games_leaderboards_white.png using Guid(75263024e8131ee42b20cb4a94065fd2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '192fe50c5fed5781c7fa53ffe4e6afd9') in 0.010733 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=052494d6fb48d057d31cb116d9375294 DependenciesID=40a9a84bd3288419a65412c218c01ce5 StaticDependenciesID=1564e614858ca3847f65d42fa1b02940 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Plugins/iOS/CustomWebViewApplication.mm
+  importAddress: Guid(05694720a917746d2a56a1509c1aedc4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/iOS/CustomWebViewApplication.mm using Guid(05694720a917746d2a56a1509c1aedc4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1f4d1299991a132b17efc510d09451ea') in 0.0065167 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=44c500ed21a0d2b6980803b2e9dacb62 DependenciesID=e5400f88d636f0dc533ae49db1d24ef0 StaticDependenciesID=ae835e70d3c35597ef694e9ff2849bdb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000214 seconds.
+  path: Assets/Plugins/iOS/CustomWebViewApplication.h
+  importAddress: Guid(020a1dac217b146be9bf7fd05f67b020) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/iOS/CustomWebViewApplication.h using Guid(020a1dac217b146be9bf7fd05f67b020) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b19e3d61fb05131547cf29c7c248bfc8') in 0.0064736 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=63ade46836d3c2a4612c5695a8d9aa3a DependenciesID=c563885ea2beb649f871719c4da18567 StaticDependenciesID=46136e89971aa6b44aab768695a75cda 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Images/google/games_leaderboards.png
+  importAddress: Guid(0c4dca5e17b00974aac81701f2e75934) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Images/google/games_leaderboards.png using Guid(0c4dca5e17b00974aac81701f2e75934) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd2b83de0671f439d0ec7804e4fb36cc4') in 0.012307 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16f394a0e6be35f56e988c867d809e02 DependenciesID=256ef38a8b8c6af16bfd18ebb5da56a2 StaticDependenciesID=25d5442571ad931a3eee43d83bdc1021 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Plugins/Android/play-services-base-8.4.0.aar
+  importAddress: Guid(0ded5edcd72d44ba39eecf09f5174e27) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/Android/play-services-base-8.4.0.aar using Guid(0ded5edcd72d44ba39eecf09f5174e27) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '25dbf30c955227fa8f32bed24a0dd32b') in 0.0050425 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e31c11c55bed4b540412b45ad78253be DependenciesID=91fd4a139670e7ed9453942076a9338a StaticDependenciesID=3059f74a3465f94a8cc8b5602af28ed5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Images/google/games_quests_grey.png
+  importAddress: Guid(daec103277896f147a9a173252afb7e2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Images/google/games_quests_grey.png using Guid(daec103277896f147a9a173252afb7e2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'eddfe5d4b887f1d4e92bd87b9950ee0e') in 0.013073 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e9b364d2ac86cc9e1a5e3788e8f8101a DependenciesID=a329ce240c077a21251f41b427caa390 StaticDependenciesID=0b01d6924d368429b4608fff08d71088 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/GooglePlayGames/Platforms/NearbyConnectionClientFactory.cs
+  importAddress: Guid(ff1201bd0205943ba9c881e50e38156b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/NearbyConnectionClientFactory.cs using Guid(ff1201bd0205943ba9c881e50e38156b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6677c849439b08c8365a58333a452493') in 0.0047866 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6a8a158ed21a528a4ab0374c090d1617 DependenciesID=0c6ff4aaed6772ef2def4e2b914c5053 StaticDependenciesID=3b47288dac8cd97943a2970625eb19bb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/Images/google/games_matches.png
+  importAddress: Guid(9c6549727e1c0f6498c07d24b2bb916c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Images/google/games_matches.png using Guid(9c6549727e1c0f6498c07d24b2bb916c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f9b5496013e2bd577db2c18a75629e4b') in 0.0099838 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b0ebf74078b0f1075c78069db2076a61 DependenciesID=7ae2532c159399f6b4d439efbc0b90a5 StaticDependenciesID=7879c6bd06f4a85d207560a025e2c513 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Images/Awards/award-41583_640.png
+  importAddress: Guid(d4048af9ba041ea45a3fad2f20ac1aee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Images/Awards/award-41583_640.png using Guid(d4048af9ba041ea45a3fad2f20ac1aee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a2e03b1b5629a9c499862b0b4c38f6c7') in 0.0122276 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9b7888b89e9cc68400739b0cee578482 DependenciesID=84680490cf5fe1d179c1061b2b43c029 StaticDependenciesID=d79001b8d098ebed1d9c490c4d7a524e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/GooglePlayGames/Platforms/IClientImpl.cs
+  importAddress: Guid(087ab315858334a5cb48796605af611f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/IClientImpl.cs using Guid(087ab315858334a5cb48796605af611f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '91f2b979d8cdcc8f3826a79cdc0dab62') in 0.0035634 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=54440a0f4dda5c5dd3ea78ac105e4424 DependenciesID=8b012c13c955e517db34e8c1533cf9cf StaticDependenciesID=052a2f551e5d47d0cc363e1937512ef1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000143 seconds.
+  path: Assets/Gamestrap UI/Graphics/Borders/Border Circlecut sm.psd
+  importAddress: Guid(ff0d5bfaf0bed3647b5c0a860ccb4955) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Borders/Border Circlecut sm.psd using Guid(ff0d5bfaf0bed3647b5c0a860ccb4955) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8499bce267fcf68cee17d0c50a431849') in 0.0129105 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7247c3f2341f65b5ace9a56f5789b35c DependenciesID=6b04c7b504e6d4c5fc9bfd1bcb745456 StaticDependenciesID=46106e578e98913362089b9c7531419c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Gamestrap UI/Fonts/Lato/SIL Open Font License.txt
+  importAddress: Guid(204066881da23c947bbe84ead26c6cb3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Fonts/Lato/SIL Open Font License.txt using Guid(204066881da23c947bbe84ead26c6cb3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8e504eb169369ec1d2c0f9dc11d9faff') in 0.0047289 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fc67ea43924387683af425024b8b8553 DependenciesID=b83b344d43f54a4c9c61cc161068557a StaticDependenciesID=c122d3bcc87b8ad4df8e71dad44b383e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Gamestrap UI/Graphics/Borders/Border 2-Slice Round sided.psd
+  importAddress: Guid(8bf83e5cae8523f42aaad848c6750340) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Borders/Border 2-Slice Round sided.psd using Guid(8bf83e5cae8523f42aaad848c6750340) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '79499a41664937fdf68e36f3dcf484d4') in 0.0142325 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b22d853f7daae245b023882cd4a941b8 DependenciesID=ecfb25c52ec5f1221db5d12edc01cfed StaticDependenciesID=5051b4df21bdc645a9fd6d0cf4941666 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Gamestrap UI/Graphics/Borders/Border Circleout lg.psd
+  importAddress: Guid(c9f5bbd7d8fd0254a9615aa586b466e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Borders/Border Circleout lg.psd using Guid(c9f5bbd7d8fd0254a9615aa586b466e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7be152d931ffd16a1f1e86a1514f77d4') in 0.0092773 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1c1c167675198eb39b62785d84c21d8b DependenciesID=51fa65f5c7d54f5a460a6097be94facb StaticDependenciesID=0e674b674c7a8d08a428ccb86e25d056 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Gamestrap UI/Fonts/ubuntu/Ubuntu-R.ttf
+  importAddress: Guid(db214c788ab3e11479dd4621dc12c714) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Fonts/ubuntu/Ubuntu-R.ttf using Guid(db214c788ab3e11479dd4621dc12c714) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '597e7ec8ee2687b66f06186ca5aa0f9b') in 0.0074212 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f74ba9a953c08d24238e285a086b4c2e DependenciesID=423d96b413499b1b969865153aee2a43 StaticDependenciesID=4abadf9be04ec6d070ebb979d3a68387 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Gamestrap UI/Fonts/Lato/Lato-Light.ttf
+  importAddress: Guid(94ea7c2c42102b8478e8f286c8147dee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Fonts/Lato/Lato-Light.ttf using Guid(94ea7c2c42102b8478e8f286c8147dee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9d8bd13f05650c82c71a630dd9f1af09') in 0.010643 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=51c73bd4a2b93af3ce8837d159600061 DependenciesID=b96b2431c93387c2defedabe85b20b41 StaticDependenciesID=18096c88a2d85a1cb09ed4a2bfaada3e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Plugins/Android/play-services-basement-8.4.0.aar
+  importAddress: Guid(4e1c4af07bed24610a7b30df11dd3951) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/Android/play-services-basement-8.4.0.aar using Guid(4e1c4af07bed24610a7b30df11dd3951) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7dd4e0f5d1eb79909e58a153112bdcb9') in 0.0050698 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5598f47d787cac388d5c184cce7827ed DependenciesID=a1d6dd3bbea85b2f0d1c27a97efcf6ef StaticDependenciesID=328181fa5a266bc3408c0d651495bbb5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000112 seconds.
+  path: Assets/Gamestrap UI/Graphics/Borders/Border Round lg sided.psd
+  importAddress: Guid(599dc4b36e5d49f46b7fa8c8ca46a55c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Borders/Border Round lg sided.psd using Guid(599dc4b36e5d49f46b7fa8c8ca46a55c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '93d1940a1d2574694a44538cd3a9210a') in 0.0098897 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b95bbda82ef63189260494603553a59d DependenciesID=6c88969aacb5ec7925239d92e2a25913 StaticDependenciesID=12a914e801a1dce2a323eae1eb1c781f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.264894 seconds.
+  path: Assets/Gamestrap UI/Graphics/Borders/Border Square.psd
+  importAddress: Guid(a7667b5eee8e57147aaa71311d36a077) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Borders/Border Square.psd using Guid(a7667b5eee8e57147aaa71311d36a077) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b5cf44e9f46d6b26e339c56d4c31f619') in 0.0083753 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b4ceaae9cf234382cafd79accb1ac120 DependenciesID=c4fd6e1f534af6ddf3e6525224e7771b StaticDependenciesID=91d98415ddf3c2e2f0255dd77c4d50a3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_eye.psd
+  importAddress: Guid(0950cf2ffcf1aeb4f9d108ab2ca520af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_eye.psd using Guid(0950cf2ffcf1aeb4f9d108ab2ca520af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '79a5d0aa69febf8b46d31be00b6e9730') in 0.010586 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=56eb95b6b1ac4a72341922e71a102321 DependenciesID=39f05a73eb9caf2236cff6a12289d8e6 StaticDependenciesID=53e82e522be3ec82ef81e37d3ca60268 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Gamestrap UI/Graphics/Borders/Border Squareout sm.psd
+  importAddress: Guid(4ae26f24e04dc8a4392f7cf180abee6d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Borders/Border Squareout sm.psd using Guid(4ae26f24e04dc8a4392f7cf180abee6d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c8cbcb73bb1d8ce05765ba08b0507c9f') in 0.0152228 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c23b5eeda1f3c5848a807b1da2f95b08 DependenciesID=26ff85a002262e4521ebde8f57245280 StaticDependenciesID=bcf24ffcdcc9b2071f3d56e1db7b815c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Gamestrap UI/Graphics/Fills/Fill Circlecut lg.psd
+  importAddress: Guid(f0ae6789f9d16db479e1aa093496f32a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Fills/Fill Circlecut lg.psd using Guid(f0ae6789f9d16db479e1aa093496f32a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3b434c7d351e83da182fe4dcf5cbee6e') in 0.0089499 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=92367d1f07716373fd5a12b968422492 DependenciesID=6a51e38ff2b674ee11543ae988520660 StaticDependenciesID=fb2ae0715cae64576386c35b85dbcca8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Gamestrap UI/Graphics/Fills/Fill 2-Slice Half Round sided.psd
+  importAddress: Guid(f38276f26ae43ee44b1636b8d59b2e2f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Fills/Fill 2-Slice Half Round sided.psd using Guid(f38276f26ae43ee44b1636b8d59b2e2f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd72cc82568f994e39a2b7eb6eb917540') in 0.0106864 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d6537376a78fe2921c8ed64f44ff94f DependenciesID=0955d8bc6954f4db159ae43042909ba4 StaticDependenciesID=620bc2e4d2e6e8d27fa184ff683a6d5a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Gamestrap UI/Graphics/Fills/Fill Round sm.psd
+  importAddress: Guid(9b2ae7a44750d1d49b41d25d5a7624f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Fills/Fill Round sm.psd using Guid(9b2ae7a44750d1d49b41d25d5a7624f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a4fa315fc7f71e4034d86b34f9233385') in 0.0118834 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d5b19a361b42144d79603ec79fa6d873 DependenciesID=2d3c201e53b2ea850a01107cc6a7550e StaticDependenciesID=1d2fd49c8aabf1d9f0bcb8c2dc43fd16 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_share.psd
+  importAddress: Guid(4b8f8cf00c7569244b4c92bdde861fc6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_share.psd using Guid(4b8f8cf00c7569244b4c92bdde861fc6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6c47cc322597d6880faceb1c0ec74733') in 0.0096676 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d4016f07e393e61bb48733461154c3b DependenciesID=b48feb3f65d36b3a3bbc1a0acbc0cbde StaticDependenciesID=683e6a0664aac8d6febffda0fa765b37 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000137 seconds.
+  path: Assets/Gamestrap UI/Graphics/Fills/Fill 2-Slice Pointy sided.psd
+  importAddress: Guid(88844764ac023d6439dd4036bb478a3b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Fills/Fill 2-Slice Pointy sided.psd using Guid(88844764ac023d6439dd4036bb478a3b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3ca99fe59d9dcb3c8977b910ed4f803b') in 0.012807 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3789a93c912078e8c248f2e7949be37f DependenciesID=345bf715758d25193452ff389cfe206b StaticDependenciesID=fa568ef1ee3e55479dfc6b2f454b992f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_social_google.psd
+  importAddress: Guid(7764a8d79317db1479eaad4abd577030) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_social_google.psd using Guid(7764a8d79317db1479eaad4abd577030) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3a70e0aaded9f36cb744fd42024f263c') in 0.0109435 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2db7d7259239cd3a6ee071de8d4c7238 DependenciesID=12b940050fa9c45d1c6dd91e0c58265c StaticDependenciesID=b768f67021ada5585f7d079e7aa5dc1e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Gamestrap UI/Graphics/Fills/Fill Circledouble sm sided.psd
+  importAddress: Guid(0efbd0a791296af499587ef3418b08a1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Fills/Fill Circledouble sm sided.psd using Guid(0efbd0a791296af499587ef3418b08a1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'dc657bf5191292d08130c829cba25ef1') in 0.0097222 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=12778a6ef18e3c0ab9c3f8b4cbdff578 DependenciesID=b05322abeaf9b44d0f0db368ad4747c7 StaticDependenciesID=bb67f7ba84135af4c8261b914a8f9940 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Gamestrap UI/Graphics/Circles/circle_border_sm.psd
+  importAddress: Guid(e7222dd356fe3244ea9fed37aeacff62) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Circles/circle_border_sm.psd using Guid(e7222dd356fe3244ea9fed37aeacff62) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6a5cbe44f7e8f8f0d6063cad44361d44') in 0.0123584 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=488cd42c1414314f7c2008e56046bfbd DependenciesID=692a8b666fa00dffd3a3f682f42294a2 StaticDependenciesID=b350538105d9c94aa2150121815ed06b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/GooglePlayGames/BasicApi/Multiplayer/MatchOutcome.cs
+  importAddress: Guid(e53083b6904a24b629443e34f6223e2c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/BasicApi/Multiplayer/MatchOutcome.cs using Guid(e53083b6904a24b629443e34f6223e2c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fd55199ac6c71fc43ca997de773cd598') in 0.0041506 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=660104f284aaea996d2694c9a48b6f9c DependenciesID=bdc010e921af26cdc7b6b8f214f7fd7c StaticDependenciesID=7d468c74c5d1393f9aa90a53a248d230 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/GooglePlayGames/BasicApi/SavedGame/ISavedGameClient.cs
+  importAddress: Guid(5d4ff89980bdd4c9780aa3ceee54a51b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/BasicApi/SavedGame/ISavedGameClient.cs using Guid(5d4ff89980bdd4c9780aa3ceee54a51b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '417c4d5dc866c53559343fee27f800d4') in 0.0036785 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1789e0247405eba7f142bdf77ae9de5c DependenciesID=c901f3d2206da6aac638d4c936095cdf StaticDependenciesID=1342646928b075e1a6b090008cc10d5f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000089 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_arrow_left.psd
+  importAddress: Guid(e486f3e45b0b69f4f9b47cc4ccf37b14) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_arrow_left.psd using Guid(e486f3e45b0b69f4f9b47cc4ccf37b14) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c128daf7b65ca0e1e504cee4ac82464b') in 0.0095417 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=658d73a8992c6f0f17b22e91340cfbc3 DependenciesID=e4f8e47be2a27a0b0ee402e176fc8b7f StaticDependenciesID=ca266efd7ad17c6116df87b94e90ce60 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Gamestrap UI/Graphics/Fills/Fill 2-Slice Half Round.psd
+  importAddress: Guid(3a46c417dde19c4409cb672a1c41a1ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Fills/Fill 2-Slice Half Round.psd using Guid(3a46c417dde19c4409cb672a1c41a1ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7596b0852aae09f2dfa71954628da325') in 0.0128915 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=14bc34a12be626fe5a6e4b6a7ac3c559 DependenciesID=95ae7511fb77cfe4748e1e263432ccad StaticDependenciesID=812ab90935a7e16e00feac9b55e82599 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Gamestrap UI/Graphics/Circles/circle_lg.psd
+  importAddress: Guid(c143e150bd357e5459a47f7c6b517b92) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Circles/circle_lg.psd using Guid(c143e150bd357e5459a47f7c6b517b92) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9efaee4afa8266ad14817ce97c4ec21d') in 0.0107927 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a16647ba8f155daab0161769722325e2 DependenciesID=6dc82fe077cf5329fe0b5b1fffee7883 StaticDependenciesID=13a6a147bc683bcc61f40cf29f5a826d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/GooglePlayGames/BasicApi/Nearby/DummyNearbyConnectionClient.cs
+  importAddress: Guid(9b3f34a2bba13428789d02b53fd89a47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/BasicApi/Nearby/DummyNearbyConnectionClient.cs using Guid(9b3f34a2bba13428789d02b53fd89a47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3acefe2aeb63c6968b57ddde37cbf89f') in 0.0049371 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9a3b980b83f893339febae172d768f8d DependenciesID=2c839860b378098caa6637f9b4bea028 StaticDependenciesID=a7fb4b6c0579604b86d35aa03d76512a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_play_forward.psd
+  importAddress: Guid(27ce13463d1e7b043bfcb10ab3fbc29b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_play_forward.psd using Guid(27ce13463d1e7b043bfcb10ab3fbc29b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bdba3a8fb0b88924561944b60b67329a') in 0.0108477 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f95a987d8b6a7fb50321670ad2d41cb7 DependenciesID=178954ac09ef2dafc452505a4db45c5e StaticDependenciesID=bcb0c453cae26f137f9fe9d1ec3f27c3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Gamestrap UI/Graphics/Fills/Fill Squareout lg sided.psd
+  importAddress: Guid(b25991fb072d0794d86b0edded3bd32e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Fills/Fill Squareout lg sided.psd using Guid(b25991fb072d0794d86b0edded3bd32e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '97a4ba9e20a345adcaa70fb8b1401be7') in 0.0104541 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=783815b97242fa5b7ea485d5fa80a85e DependenciesID=b7c836de33ce4e159f3519eefb545e0b StaticDependenciesID=6c8dab519f04f2bb778c9bba621c5490 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/GooglePlayGames/BasicApi/Multiplayer/ITurnBasedMultiplayerClient.cs
+  importAddress: Guid(9313e0ba5a20b49d6a88369fc1e13524) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/BasicApi/Multiplayer/ITurnBasedMultiplayerClient.cs using Guid(9313e0ba5a20b49d6a88369fc1e13524) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'edc8ec105e81edebca538dd15df0e853') in 0.0038412 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=867cd3bc9ef00ad69dac310b9b74cf71 DependenciesID=af17de9e366c3366118c8879c3ed6ef6 StaticDependenciesID=578e6b6430043af07829a4be77315ff7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_repeat.psd
+  importAddress: Guid(9cebb6ca23657e94684c9e5dd592241a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_repeat.psd using Guid(9cebb6ca23657e94684c9e5dd592241a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4cdaa9dbfa114432ea5c592c9cb95f41') in 0.0118191 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef81a1e7c1d553b30a9559e35ee94298 DependenciesID=8669825e909af05908a666ffa05f1a85 StaticDependenciesID=b553f42b54ead06d5b9dba647ad9746a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/GooglePlayGames/BasicApi/Quests/IQuestMilestone.cs
+  importAddress: Guid(a13b20507a61c4e4188557552262581a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/BasicApi/Quests/IQuestMilestone.cs using Guid(a13b20507a61c4e4188557552262581a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8360e8e0f4bd514782b79abdfa9851be') in 0.0045339 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e00f80d11871f32aa2660d37ac5139a DependenciesID=00b0ab1a405067936c4b2aa1abea1473 StaticDependenciesID=0ab62ae260296dab67a24e5824f04a1f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_keyboard.psd
+  importAddress: Guid(ac6c8e343b58b8640b02ed9298967bdc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_keyboard.psd using Guid(ac6c8e343b58b8640b02ed9298967bdc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6628268bba4a9171a04318413a4f2f89') in 0.0102576 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e7d512f27a4b7f148087e41b86e36a79 DependenciesID=1503bc59c60e3acdbbdfc733e8679eba StaticDependenciesID=f18e65a70846c9589da616dc13df8049 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_sound_microfone_off.psd
+  importAddress: Guid(02c213fe0d95e3440af300488ac99835) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_sound_microfone_off.psd using Guid(02c213fe0d95e3440af300488ac99835) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'aa8933f944c518834c2ca9bf78e71da2') in 0.0086417 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=31898f4e17e2b0769a973a448149a5b1 DependenciesID=f4c3f3b49b17c6eee9d1be06c7fdb5e9 StaticDependenciesID=ccd40834658ca6b4218c2ead9feb053a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Gamestrap UI/Graphics/Borders/Border Squarecut lg.psd
+  importAddress: Guid(6bfec7d6b8723274995715e50a7fb3a0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Borders/Border Squarecut lg.psd using Guid(6bfec7d6b8723274995715e50a7fb3a0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'af10ad532419bddf4be79dc9e64dbd1f') in 0.0133051 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=574607cb2f948760d1400e4fac36f482 DependenciesID=7b362e29cb1f85d690212d59af931ae5 StaticDependenciesID=9f8c61aafb9b1cb2472c2081e36902d6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_stars.psd
+  importAddress: Guid(10985189a6963354ab199fb174889e60) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_stars.psd using Guid(10985189a6963354ab199fb174889e60) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '830391ab3c7198876bab32a65036b452') in 0.0109563 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4ce397bb25a3e7eafbd3df0ad0f31417 DependenciesID=22eaa91f7b50f195b55adb5ab4be02cd StaticDependenciesID=c2584171be9f064015cc5557b2333859 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_play.psd
+  importAddress: Guid(942fae65ff993894ab83401645e5aa2e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_play.psd using Guid(942fae65ff993894ab83401645e5aa2e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '113ee31c61677d765fa47b092fa3e2fb') in 0.0091579 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8e5e287bef33ddccedc12955b06573a2 DependenciesID=52c2b3630f185ab68a903e9b7a1e8d82 StaticDependenciesID=3f1db99bd25aa86a1586d6921a39b40f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_ranking.psd
+  importAddress: Guid(7f1ed0e4235e40847b960a6337ae2739) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_ranking.psd using Guid(7f1ed0e4235e40847b960a6337ae2739) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '652bf627340ad6ca6d42d2d4c0b160b4') in 0.0102978 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0116a9db3051608b710cf7cfd1da98f3 DependenciesID=17a5cb08aed54d6eed76958c2beb54c4 StaticDependenciesID=55454ac5a22d21752a48e9c644f436cd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_heart.psd
+  importAddress: Guid(efafdb0755a5f9742a5bf8b2af7a53ed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_heart.psd using Guid(efafdb0755a5f9742a5bf8b2af7a53ed) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd49ae52a2342312bfe07df7481d393f6') in 0.0096535 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d99bc31f905cea1dc9132d134c97f6a DependenciesID=60bd336736f05a94f7b2b40c8440d4bb StaticDependenciesID=4f9da782205b77cf0dd4de45f4249253 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Gamestrap UI/Graphics/Fills/Fill Circledouble sm.psd
+  importAddress: Guid(7601c4a3947338541a5b31ee9e213f45) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Fills/Fill Circledouble sm.psd using Guid(7601c4a3947338541a5b31ee9e213f45) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0ab49c6423c057060703ec8b73bf68bf') in 0.0103406 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b535d1ba319cd2056c1222188c8bca68 DependenciesID=370a06079253c53176f9714f8c8d5754 StaticDependenciesID=e3030f60cb25cbd77fbf3fde89c18f41 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Gamestrap UI/Graphics/Fills/Fill 45cut lg.psd
+  importAddress: Guid(93c8d024b3370744099465377c7b06dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Fills/Fill 45cut lg.psd using Guid(93c8d024b3370744099465377c7b06dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '659528d5c060b3827608ce986dac8c48') in 0.0129873 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b95d582d85721cbbef5690c6d5738742 DependenciesID=8854b86f0b9cd0e95bf670692b05ff77 StaticDependenciesID=7dc1281cec8aeea066d4c7eba562f9b1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_trophy 1.psd
+  importAddress: Guid(0729da441c653ad438d61288a1615b60) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_trophy 1.psd using Guid(0729da441c653ad438d61288a1615b60) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '01106323b12c38b9b1ec381b7578d848') in 0.0103975 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=11d6d097cc3532e951ac334112ae0dc2 DependenciesID=6569bd3116a1850e178ad9c4609d2bc1 StaticDependenciesID=dfdb23df1c453d07064d30712981f1b1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/GooglePlayGames/BasicApi/Multiplayer/Invitation.cs
+  importAddress: Guid(28a679d948b9b4be8bf507e2c05e9d7c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/BasicApi/Multiplayer/Invitation.cs using Guid(28a679d948b9b4be8bf507e2c05e9d7c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '32da8310a78d2b35d0705d6d3d8b19b7') in 0.0040632 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1c88a9f771bce15d976541e1ec9608b6 DependenciesID=b6aa0d4a3cc9fb692d9b66dcd9c8d6e4 StaticDependenciesID=94eb29ad0d1e4b80712955763e953fb7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000278 seconds.
+  path: Assets/Gamestrap UI/Graphics/Fills/Fill Squarecut sm sided.psd
+  importAddress: Guid(39a278e84225d1245b0a5c42a3555918) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Fills/Fill Squarecut sm sided.psd using Guid(39a278e84225d1245b0a5c42a3555918) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bcf18ed6d7dedac60137622190f71951') in 0.0090411 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5582db2e79cf965cc8c3d72d419067f7 DependenciesID=515de7e17926039ebb057c6f912e58f5 StaticDependenciesID=56aed8e910a0c9b3201ddae926ad01ca 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/GooglePlayGames/BasicApi/Nearby/ConnectionRequest.cs
+  importAddress: Guid(c7f9bb6b249224f99ad05a87d3e4ee34) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/BasicApi/Nearby/ConnectionRequest.cs using Guid(c7f9bb6b249224f99ad05a87d3e4ee34) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'feda293dea2980b080183160dc50a5d0') in 0.0043101 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f61c656adfbfd46cac0aa3c83d1fd32a DependenciesID=5c6b24ed355cf848e094c888fed83656 StaticDependenciesID=6f689731471ab1e62f60e807b9622378 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/GooglePlayGames/BasicApi/Multiplayer/IRealTimeMultiplayerClient.cs
+  importAddress: Guid(68aa62eed73bf4b448d9f21dd702975b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/BasicApi/Multiplayer/IRealTimeMultiplayerClient.cs using Guid(68aa62eed73bf4b448d9f21dd702975b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9a1ff8eadd8d972c7c9546ef84060ce2') in 0.0043756 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=78ac5ba0c102ae41efd34e802d3d477e DependenciesID=6176d2415dae59db9742517b962a1933 StaticDependenciesID=ca607f0a64428a91da7f09e5507f95a2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_arrow_down.psd
+  importAddress: Guid(8fca779ec867e4042a7fea3879b3945b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_arrow_down.psd using Guid(8fca779ec867e4042a7fea3879b3945b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'acee32347ada1e45ec54f6553062078e') in 0.009512 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cbc97a0b3768105e4ebd38753997e98f DependenciesID=b28d9a12b614680bf3077c0ba9b71bf4 StaticDependenciesID=03f261c7d399024a7c8905f3e0b0141b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_warning.psd
+  importAddress: Guid(06140c28e469db549b3d860b0bc58683) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_warning.psd using Guid(06140c28e469db549b3d860b0bc58683) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0aa4d998191a6f0742381d2ade0bc9a8') in 0.0101768 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eaf92b5cd000739ee7f6e2ae85f4b9e9 DependenciesID=603bea0d46238fd5ae41c37f41b6275c StaticDependenciesID=a9748de78cfe13a71a3c073ea0564209 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Gamestrap UI/Graphics/Icons/icon_thunder.psd
+  importAddress: Guid(8d63e948cf2b87a4ba0d3da0d7d65062) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Gamestrap UI/Graphics/Icons/icon_thunder.psd using Guid(8d63e948cf2b87a4ba0d3da0d7d65062) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e1520ed07b52e9d5926aa1ea229da41f') in 0.013282 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b0cf2eb00dcec81488ef4e7aeb7e7903 DependenciesID=dcf97afaf6e15d55a635ad9a55e589af StaticDependenciesID=2241c36721d80f762bb781c89d0d7396 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.120912 seconds.
+  path: Assets/GooglePlayGames/Platforms/IOS/IOSClient.cs
+  importAddress: Guid(a8218d48b214a487ba7cee0a2da093f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/IOS/IOSClient.cs using Guid(a8218d48b214a487ba7cee0a2da093f7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5b94217a898ef7bf0950a58841a35ac2') in 0.0049157 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6c0af4ab6c8e50e7284492787628674f DependenciesID=8882a9b732c619948a1b7609becf33b0 StaticDependenciesID=09034ae2cc8a43151b281a90b82a98c1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/LeanTween/Examples/Scenes/GUISlideImageIn.unity
+  importAddress: Guid(9dfd2f0f7af014addb94a1e09a3e81dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Scenes/GUISlideImageIn.unity using Guid(9dfd2f0f7af014addb94a1e09a3e81dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '08e93367846b364b48d0445ea0334f3a') in 0.0117558 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=95128437f9b31968846a39e3873d4e03 DependenciesID=edd425d2cd526a2ada1f54f72510d169 StaticDependenciesID=9a9d910d1201ce35cc4849cb1f9fc422 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000142 seconds.
+  path: Assets/LeanTween/Examples/Models/CameraShakeText.fbx
+  importAddress: Guid(f4d8d07c107904cdfb54156450f020f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Models/CameraShakeText.fbx using Guid(f4d8d07c107904cdfb54156450f020f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2f4cfa724535e920badc95f68b2d98fd') in 0.0487755 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0cf626e8bd6637f0d0d51d4846da37a2 DependenciesID=c7ec1c104ca497e4dda8e452989ae7fd StaticDependenciesID=d86e0c1379f40d3c82eba95e9c900276 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/LeanTween/Examples/Shader/2dUnlitWithFade.shader
+  importAddress: Guid(8bce9282b1bfd475284fd2e72b37403c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Shader/2dUnlitWithFade.shader using Guid(8bce9282b1bfd475284fd2e72b37403c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9297577385040d059d8ef1cbd649f9a2') in 0.0070959 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=459e94cbaf93d9cb5ed0378a46515308 DependenciesID=78cc7d3f0d59c048aa172bb2e0de8774 StaticDependenciesID=ec46ae4ab8797d89d547bbd8656bb2b4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/Cwrapper/NearbyConnectionsStatus.cs
+  importAddress: Guid(ab6fb905cbbc340cb87a8bd95e562512) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/Cwrapper/NearbyConnectionsStatus.cs using Guid(ab6fb905cbbc340cb87a8bd95e562512) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '37641b98c28af4a79d2710f70091b44f') in 0.0051104 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b5c20b01dd31cdf048b3626901103b0f DependenciesID=5e579412ab6be6f81d8f2df7b98c7d09 StaticDependenciesID=9776d157361da2a3d428749b8e319d2e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000131 seconds.
+  path: Assets/LeanTween/Documentation/classes/index.html
+  importAddress: Guid(a23cc63a765c44c9c82fb33b1ecb455f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Documentation/classes/index.html using Guid(a23cc63a765c44c9c82fb33b1ecb455f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2629a99dc1f14ffe60aaba880e289da5') in 0.004862 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b9402c788844cc2936f8c03374d26a58 DependenciesID=b3d417f9106cf614a93e7169a839c3f8 StaticDependenciesID=44cf65e79a0bd56eea4f7770dd89f581 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000103 seconds.
+  path: Assets/LeanTween/Examples/Scripts/TutorialPresentationFinished.cs
+  importAddress: Guid(6d3fc03d8caa646c784d7df0615f360b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Scripts/TutorialPresentationFinished.cs using Guid(6d3fc03d8caa646c784d7df0615f360b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9d617c388714d2ceb74d691ba82ca7cd') in 0.0040539 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9a0570afc198bcb67d1fe9fb1bb84180 DependenciesID=b102a989878e273c10ca6359f5cedd0b StaticDependenciesID=20f9bef1c468e9bbb2626a4fd8664e73 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000091 seconds.
+  path: Assets/LeanTween/Examples/Scenes/GeneralCameraShake.unity
+  importAddress: Guid(a99971c1311c6405d8d2897f3f42ad32) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Scenes/GeneralCameraShake.unity using Guid(a99971c1311c6405d8d2897f3f42ad32) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '700536aec1285e11370d6253156539a0') in 0.0058132 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e7b7b702355299a4472020966334ca6b DependenciesID=adfcd4acdbe546a739bce52ddeeadc66 StaticDependenciesID=a3e95431b05f6c57af3169687c278c86 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/Cwrapper/Builder.cs
+  importAddress: Guid(99a41cbc265ba4a78a31e6320df48573) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/Cwrapper/Builder.cs using Guid(99a41cbc265ba4a78a31e6320df48573) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1d624daeb2645e626a47cb729fb120be') in 0.0043731 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d1b9e01e02503ca07475c2e09690e6e DependenciesID=ea4a81d1c220775ab602105726226ac9 StaticDependenciesID=567081e1d802b428708e1c08cebf237b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/LeanTween/Examples/Scripts/GUIExamplesCS.cs
+  importAddress: Guid(876bfcaf53a664f29a628faa9fa332fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Scripts/GUIExamplesCS.cs using Guid(876bfcaf53a664f29a628faa9fa332fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7e0ce7098ed34a0d030006fe006752e1') in 0.0033618 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6b058a9b3cae1595685a596afa136b4 DependenciesID=75023e474d91fbd7c0e87e7e294331c7 StaticDependenciesID=17b1956dda14288fba02a46374d29b61 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/Cwrapper/QuestManager.cs
+  importAddress: Guid(0e74ffa4523ca49bd9be435c5807b1fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/Cwrapper/QuestManager.cs using Guid(0e74ffa4523ca49bd9be435c5807b1fb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'eead55c9fd5b918a11180af8cc0fc0d9') in 0.0044269 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=62c2bda1603c3df5ede2e89354ef2feb DependenciesID=88e724941b6301bb848ef5967df68317 StaticDependenciesID=6711e05ed8d893e50805773a9477b76c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/NativeQuestClient.cs
+  importAddress: Guid(00e67e97029f64d44904d85583893fe9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/NativeQuestClient.cs using Guid(00e67e97029f64d44904d85583893fe9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '227f9e66a0f17a6c9908e3a7c6103d29') in 0.0038054 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=10a97b0b31079da5b65476e832149f64 DependenciesID=00979cdb0de10965b89a25b57bf78206 StaticDependenciesID=fc27342c291f3cc7b7a88c0efac58b8b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000130 seconds.
+  path: Assets/LeanTween/Examples/Scripts/GeneralBasics2dCS.cs
+  importAddress: Guid(9b39dd70d168b4cbea9a7b8561d9accc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Scripts/GeneralBasics2dCS.cs using Guid(9b39dd70d168b4cbea9a7b8561d9accc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4012aa0e12054e9b19ce13da0d3efd1d') in 0.003139 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bfb9efbbda3c8d3c42cb8bdaad968d0d DependenciesID=dddde1b8826eebdc93fa080936bd788f StaticDependenciesID=a601f53d569904d2bfa7f71446d31594 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000123 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/Cwrapper/Player.cs
+  importAddress: Guid(a840219c1c2694e31ba4431e8db45f61) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/Cwrapper/Player.cs using Guid(a840219c1c2694e31ba4431e8db45f61) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd349add483cd9d9e10d945e8b094370a') in 0.0040632 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16f3785c10ef35e55fd7a2a99fde9042 DependenciesID=b3f710885a8c1f34d9b7434585a40408 StaticDependenciesID=da8293e14bb3260980bbace82b365971 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000068 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/NativeEventClient.cs
+  importAddress: Guid(7243e2ded63c2436ebdc8818570f9e10) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/NativeEventClient.cs using Guid(7243e2ded63c2436ebdc8818570f9e10) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '42231d510f3ec19cf694142032b172c0') in 0.0037705 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bafa8e099eaa902ba01126b33dc92afb DependenciesID=eb97476cbf0f03165f3a358fc7bc8412 StaticDependenciesID=58093d5d82a2d906f322757a2ed23349 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Plugins/Android/MainLibProj/AndroidManifest.xml
+  importAddress: Guid(94678562e48454a2c8c18f8ea34c6c25) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/Android/MainLibProj/AndroidManifest.xml using Guid(94678562e48454a2c8c18f8ea34c6c25) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1869321b41974a5ea1c74239ede28f9b') in 0.0040315 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d623f8e7ec324d6964f927036e7a83d DependenciesID=1ad0fd1820a6c3b9821348f7b63379a1 StaticDependenciesID=fe7919d7703a23b3fd08f048e012ff2c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/LeanTween/Examples/Scenes/TestingAlpha.unity
+  importAddress: Guid(9967e23fcca284b36bd55a47eaa6c625) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Scenes/TestingAlpha.unity using Guid(9967e23fcca284b36bd55a47eaa6c625) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '672612f3ccae67caf44aca1347edbdb9') in 0.0045965 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d79821e81674079afe74b26ad6fdbae DependenciesID=a5c4361f71e1495bb8582f0bfa751187 StaticDependenciesID=7623660ee91390c447e22c148a6f2ca0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000093 seconds.
+  path: Assets/LeanTween/Examples/Prefabs/Grids.prefab
+  importAddress: Guid(6a9d822b319924ae7a120c7f2ba0b067) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Prefabs/Grids.prefab using Guid(6a9d822b319924ae7a120c7f2ba0b067) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2cc8f04156ceb78911632bafc4f48a9a') in 0.008047 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0402c047ac79b8710be6183bbc39e115 DependenciesID=032ddd7a9578ecade0ab162553ebc0d8 StaticDependenciesID=2b3ceef3d686a519fdd36267cd0908d8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 392
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/Cwrapper/InternalHooks.cs
+  importAddress: Guid(d4489f20c4db64188a1a72c0a332c132) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/Cwrapper/InternalHooks.cs using Guid(d4489f20c4db64188a1a72c0a332c132) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e4a6cbff390d09a2e5fd7e6210f1fea7') in 0.0047053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5fe961954e05a3dca31c2815519a348b DependenciesID=602bab77b34158e7a30cdd70a1e88f3a StaticDependenciesID=c41f381dd51ccea140afe1b32bd3397b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/NativeTurnBasedMultiplayerClient.cs
+  importAddress: Guid(67657391502934a31a1dda11383ae80b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/NativeTurnBasedMultiplayerClient.cs using Guid(67657391502934a31a1dda11383ae80b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '68bdcd09874b07ba128a108dda935425') in 0.0037691 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a3df9b5d4936b723acdfc1be5896ce60 DependenciesID=cfc48fc7b52c4ea7d8f223624a8585e0 StaticDependenciesID=0d50f50ef08344fa1221aa696455ea0a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/LeanTween/Examples/Models/2dText.fbx
+  importAddress: Guid(c0f35ff1d23074af5bcd82d9caa31ebe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Models/2dText.fbx using Guid(c0f35ff1d23074af5bcd82d9caa31ebe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0fc4953d4fea5f0a9361f16db118d04d') in 0.0146905 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2652e790c566b2cc23c1cb2576546d8d DependenciesID=524b28f50888a3938650e69c2804a530 StaticDependenciesID=bdf2397a0ec81d5c555a5c2cbdacb704 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/LeanTween/Examples/Material/Mock2d.mat
+  importAddress: Guid(ab11516f0780f4d438844432fc7e8070) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Material/Mock2d.mat using Guid(ab11516f0780f4d438844432fc7e8070) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a46702387aabd2a28a64949c8a04b2d4') in 0.0263317 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0c4395dd13e46797d437a39c0bdd2caf DependenciesID=92355ace2418a407f570d82b95aa4a51 StaticDependenciesID=def5eba15de9a539f4696591bde3c464 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/LeanTween/Examples/Scenes/TestingEverything.unity
+  importAddress: Guid(22e1e363584e94ef6a9661ede1f4e358) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Scenes/TestingEverything.unity using Guid(22e1e363584e94ef6a9661ede1f4e358) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '04c6e6a3d6a2b3f70ce24ce3b3bea9e9') in 0.0042035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d95f473ea903eb70762c2ba669880001 DependenciesID=97b29ee04073c23efbc3f39737c041d1 StaticDependenciesID=b2f24257c4d2428e28d2e6ac65782d42 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000054 seconds.
+  path: Assets/LeanTween/Examples/Textures/HorizontalGradient.jpg
+  importAddress: Guid(547f51a8eea214bd7a5863356fd25619) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Textures/HorizontalGradient.jpg using Guid(547f51a8eea214bd7a5863356fd25619) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0308c44b94d2ff2929a74791f204be46') in 0.0102444 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=873db2a9fe1acc1babf6e5887474ec90 DependenciesID=03c245de8c8cf639e545a4fbc32a267f StaticDependenciesID=2e82eb2102ab6cd766f00d111dfcce4b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/Cwrapper/NearbyConnections.cs
+  importAddress: Guid(2f5b542297e1345eba55b8616475a935) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/Cwrapper/NearbyConnections.cs using Guid(2f5b542297e1345eba55b8616475a935) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'af00bcf8b06f1af32a7a0803f82b9b40') in 0.0054289 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2a1bd5f3d22ecab225cf355c6706b8ec DependenciesID=57907c613977a02cd4e309d8098edef7 StaticDependenciesID=e8e2b3b918635aa5b3f3d63c27b24baa 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/LeanTween/Examples/Scenes/TestingPunch.unity
+  importAddress: Guid(6cd53863374404f7b8e101f758cc46e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Scenes/TestingPunch.unity using Guid(6cd53863374404f7b8e101f758cc46e7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f1561f97f08ded4dc0a3fa619fc252e7') in 0.0051989 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2c7405588055d1ab879ba81d0f41a8b3 DependenciesID=0cac5116d965df2fb2ccce8fa2cd4b05 StaticDependenciesID=614977cc3fb971dff71c0df92410ef29 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/LeanTween/Examples/Scripts/Archive.zip
+  importAddress: Guid(950dff8c2dd5346409806b627ff3691f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Scripts/Archive.zip using Guid(950dff8c2dd5346409806b627ff3691f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '21d730401d55bedf44f12a5ad9cf6f81') in 0.0042557 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8dd0b7605f84ac7002ffafc0f30b6464 DependenciesID=3a638ece511de79fe61bb657cac42592 StaticDependenciesID=83044c61a70d93cac3d772ce410ae209 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/LeanTween/Examples/Scripts/PathSpline2d.cs
+  importAddress: Guid(15c036b11e3ff486ea685da06fa305f6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Scripts/PathSpline2d.cs using Guid(15c036b11e3ff486ea685da06fa305f6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8267e2b238854a0f523d4942989e712a') in 0.0033944 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9d4f5b43893ddd6417c827851db6593b DependenciesID=55e2f8832726df59b9ec47e196e9403a StaticDependenciesID=08cb72f478e57eded879b003c548aa25 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/Cwrapper/MessageListenerHelper.cs
+  importAddress: Guid(2ca5544776d7d499c86eb93e871af9ba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/Cwrapper/MessageListenerHelper.cs using Guid(2ca5544776d7d499c86eb93e871af9ba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1be07bb2adb0551e656fd335873b1ccc') in 0.0032968 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a9161c262c6d741c8fee2317c8362f3c DependenciesID=756dc3c5ee582664ad83173854602fda StaticDependenciesID=4538ae2a9fb8ff7ca63028d68b64a84f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/LeanTween/Examples/Scripts/TestingUniqueId.cs
+  importAddress: Guid(5a50fba5ea64c43af8e59b43f81661d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Scripts/TestingUniqueId.cs using Guid(5a50fba5ea64c43af8e59b43f81661d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6da61553b30144abe0e289794de8ec79') in 0.0038894 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b4f74efd66fb4974dea232eaa2f31b6e DependenciesID=46cb9cde9bc41cf3045f2596aa7a2da6 StaticDependenciesID=35b672f6013c95ffe012c93d5e6ef0e0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000160 seconds.
+  path: Assets/LeanTween/Examples/Models/BasicExamplesText.fbx
+  importAddress: Guid(803bfbdea65eb4ebe96e481875403860) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Models/BasicExamplesText.fbx using Guid(803bfbdea65eb4ebe96e481875403860) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ef8f650a02361a8af42c81f69c2965bb') in 0.0153912 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a788d6ac8c88afad7e9b81dc380ede3a DependenciesID=668052301f492f530e1f6154172c297c StaticDependenciesID=494d05e8606139135bb2a6f8fe362f27 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 26
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/LeanTween/Examples/Models/SimpleAvatar.fbx
+  importAddress: Guid(c8c942998fe7e4845bed23e105bd031f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Models/SimpleAvatar.fbx using Guid(c8c942998fe7e4845bed23e105bd031f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1b476fa891323b61df56bbd3c7550f0b') in 0.0142503 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e4f1434afdb688ba00459889b369db0e DependenciesID=606c9cce57890f869d51a2e8b595af9f StaticDependenciesID=a1950d89277ec312c3b1c408c11e76de 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/LeanTween/Examples/Material/WalkingStick.mat
+  importAddress: Guid(3285d6d0bc506494b8fecba4d7aada26) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Material/WalkingStick.mat using Guid(3285d6d0bc506494b8fecba4d7aada26) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cde6fd76f48e1767f739ce1bcd133f73') in 0.0244999 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3dea92c6be716aefb3e35a5c453b6508 DependenciesID=e57d9ffe4cd93a06731d61c8527aeede StaticDependenciesID=e3e495e58bc85d994755c8c25e11ecbf 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/LeanTween/Examples/Scenes/GeneralBasics2dCS.unity
+  importAddress: Guid(db7afcf97d5f646b9986f7e84ca1ac68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Scenes/GeneralBasics2dCS.unity using Guid(db7afcf97d5f646b9986f7e84ca1ac68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0e2cdc87f97b45c8d38279c816f21067') in 0.0057688 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8c7478f5ee00e2e789f5ea4cef657e65 DependenciesID=279ff6c83e99a56e4816d5b8b8cc1e48 StaticDependenciesID=7e637cec1166360daefd8c8a284ce1b4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/GooglePlayGames/Platforms/Android/Developers/JavaObjWrapper.cs
+  importAddress: Guid(3ab44a9bc15ef4b1ab3de8aeb57aff0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Android/Developers/JavaObjWrapper.cs using Guid(3ab44a9bc15ef4b1ab3de8aeb57aff0f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '25255798c6fabd4271cf5992af875358') in 0.0046743 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b156ae0a2c23ca61e2568a98cf545238 DependenciesID=8558f84af8c8cfb243741e7b87d77817 StaticDependenciesID=d812161a6d33d211546d200a91503da2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000105 seconds.
+  path: Assets/LeanTween/Examples/Scenes/PathSpline2d.unity
+  importAddress: Guid(b5daea63c1cc14d709cb8f5dc7d19173) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Scenes/PathSpline2d.unity using Guid(b5daea63c1cc14d709cb8f5dc7d19173) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c8b2b64d1175a8cd1619988b9d3e0e86') in 0.0061296 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=524bd8a8a09c4cc05bb4ed2049b55fe9 DependenciesID=8c0969c99df6e122fd6f999380c3ae44 StaticDependenciesID=b4a6db9b77f19787ef5e63abe304a4ee 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.196881 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/Cwrapper/Score.cs
+  importAddress: Guid(be5afcf7451ee4eda81bf9d5bc8ac82c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/Cwrapper/Score.cs using Guid(be5afcf7451ee4eda81bf9d5bc8ac82c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c520d995de8d4e7ca1e9028a58f7c2a9') in 0.005374 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fca3bd08fcd285858f043589d66f79b2 DependenciesID=0093035240226f31ae740920e4c9f80d StaticDependenciesID=e75520531920d0073ae856ce24f25e88 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000097 seconds.
+  path: Assets/GooglePlayGames/Platforms/Android/Gms/Common/Api/ResultCallbackProxy.cs
+  importAddress: Guid(4095ddf096da042c18fcfe496462783f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Android/Gms/Common/Api/ResultCallbackProxy.cs using Guid(4095ddf096da042c18fcfe496462783f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c9f067dc6312f0a0fa43dd2c46e6dc8e') in 0.0132632 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e9c6f3ac916619a7008698a7b01c6272 DependenciesID=65a54391ac92c9a6ac42b72b844c9bfc StaticDependenciesID=976a67ae4951b6494a52101f9bdc6a98 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/Cwrapper/SnapshotMetadataChange.cs
+  importAddress: Guid(f3401b01f5b834fefb925d6e4ef73ba2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/Cwrapper/SnapshotMetadataChange.cs using Guid(f3401b01f5b834fefb925d6e4ef73ba2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9af6dece0ea824ae2dc680aa8acb132c') in 0.0090216 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=65fe99fa23f88c3d32d44a9fb208e501 DependenciesID=7ada3e9dc51e97474319a889c9ef5b9d StaticDependenciesID=98dbfb514751e395f401456cab225f32 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/LeanTween/Examples/Models/Materials/SimpleAvatarMat.mat
+  importAddress: Guid(5732f0a6e68964f3eb5c3ebb94242055) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Models/Materials/SimpleAvatarMat.mat using Guid(5732f0a6e68964f3eb5c3ebb94242055) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'eff3ae6ee7ba0b4e5f63afc10d540711') in 0.0113048 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=70146e46e7d764dbbb55234c4e7694f9 DependenciesID=93a28dd2d4601672e11e724a97eb6ae5 StaticDependenciesID=0a69c2dc8a7e3af2d020af55aa71a7c9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/PInvoke/NativeConnectionResponse.cs
+  importAddress: Guid(64938c8ce7cd949f7a5fc1f957145dc3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/PInvoke/NativeConnectionResponse.cs using Guid(64938c8ce7cd949f7a5fc1f957145dc3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0217125d62b7709d7be5ffb7fa5de25a') in 0.0068496 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c79982fdc26c056d50341e9c64e119c4 DependenciesID=b2053a27234e86bd46c54f4dd867755b StaticDependenciesID=e5e5eec06edcce6e344dcdb7b60dbea1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/PInvoke/Callbacks.cs
+  importAddress: Guid(c0c2f898d8c6440eda4c21965f659bad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/PInvoke/Callbacks.cs using Guid(c0c2f898d8c6440eda4c21965f659bad) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '84253c086f3a0c86ce2ba527e9a2bc7d') in 0.0049421 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2bf104252508403b31969ff616593cf7 DependenciesID=9d0a34abbc6395ab8249d6470202f5dc StaticDependenciesID=908763f6784b2dd4d1c7dc0081c4754c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/Cwrapper/TurnBasedMatchConfig.cs
+  importAddress: Guid(bd33baf4bf8504c86abfee1feccac865) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/Cwrapper/TurnBasedMatchConfig.cs using Guid(bd33baf4bf8504c86abfee1feccac865) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3e68450e605ef6f88dea5c2ee3ce0dd1') in 0.0056409 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=31deac80bbf20d7cd498d8e165c0b7e1 DependenciesID=ccb43549b1c0283dcfc089bbdfce8839 StaticDependenciesID=2e72570954b8e8f67313e14a7b117a81 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/PInvoke/BaseReferenceHolder.cs
+  importAddress: Guid(01dde458421cf400394d2f715db9e194) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/PInvoke/BaseReferenceHolder.cs using Guid(01dde458421cf400394d2f715db9e194) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ec2db99d393f37a77b57ae7890dccbc8') in 0.0052905 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=edcf096c5aa5b81c7b91b3e79f428b84 DependenciesID=a2f14857296105e1d35841ff887e742a StaticDependenciesID=208611147bc837d70cbaececd416568d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/PInvoke/NativeEvent.cs
+  importAddress: Guid(a7439c7cd66d7466eae0113a67d12762) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/PInvoke/NativeEvent.cs using Guid(a7439c7cd66d7466eae0113a67d12762) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '08e44cb6b47d32ffd5854912e6d77aac') in 0.0053082 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cea463808da9a31dbe26129c7a808f14 DependenciesID=b463b9509d26547f6f96e8e96f92757c StaticDependenciesID=6706eada38e604affdae4af98ffb0b90 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000068 seconds.
+  path: Assets/LeanTween/Examples/Models/Materials/Material.mat
+  importAddress: Guid(af31d53076fd745faa5f05dae96c15c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Models/Materials/Material.mat using Guid(af31d53076fd745faa5f05dae96c15c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c79d643a9c9e13200f2bb93f9fe38ecf') in 0.0078966 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=caf373c41cfc2311799565d46089828d DependenciesID=c19603c32d2e66161f55664bf55dd549 StaticDependenciesID=8590ff6ae4e716c6675324d1d819b23b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/PInvoke/RealTimeEventListenerHelper.cs
+  importAddress: Guid(af3a22ae8a67646d3826438d217263ac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/PInvoke/RealTimeEventListenerHelper.cs using Guid(af3a22ae8a67646d3826438d217263ac) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ab30cb4a4b366704467b2e2e2f15975e') in 0.0064368 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bc1ce10d701599dc6f6f1031c9f658c5 DependenciesID=2bf58dd5a9da7eec041a286f51d93c28 StaticDependenciesID=361a9d06d6e1c2f8b2ca1d6ae4aea6f7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000101 seconds.
+  path: Assets/LeanTween/Documentation/assets/css/main.css
+  importAddress: Guid(f2e6f2786cebb4eb8945b46000f02d18) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Documentation/assets/css/main.css using Guid(f2e6f2786cebb4eb8945b46000f02d18) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b4b5cdca3352a62bd61a1da8e5b2228e') in 0.0053742 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2ffcb89d61444e9ea28a347c2290cdad DependenciesID=e7ff9ef96980848edcea15f60e5ac851 StaticDependenciesID=22a1ccc96a76dc4412f2e601fe9c90f2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/GooglePlayGames/Platforms/Android/Gms/Games/Stats/StatsObject.cs
+  importAddress: Guid(d4f2cd4caf65e4dd89a774b76f324341) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Android/Gms/Games/Stats/StatsObject.cs using Guid(d4f2cd4caf65e4dd89a774b76f324341) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f11d7a359818bf4a1872e875063d0718') in 0.0057779 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0c9cf867cd63d9a9da14e4d1c620fc95 DependenciesID=48741f5a6c6c2117aa51be66066a790f StaticDependenciesID=cbf6a6bae96ae5dcb6281fdedea8ceab 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/PInvoke/IosPlatformConfiguration.cs
+  importAddress: Guid(126129e2bc56243158fd9950e42c4093) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/PInvoke/IosPlatformConfiguration.cs using Guid(126129e2bc56243158fd9950e42c4093) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'de03e829339509eccb1e9c5ec379f59c') in 0.0047966 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d5967404add3ba9d0621ade9dca783f4 DependenciesID=c1d5029dc8853cf779e13d2c8a50dcec StaticDependenciesID=9a71cba929433857dfaf838af3f4e522 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/PInvoke/NativeScore.cs
+  importAddress: Guid(2051078aca75540068bda97f74ad1394) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/PInvoke/NativeScore.cs using Guid(2051078aca75540068bda97f74ad1394) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0b5813403cb1f4ec240310423996d603') in 0.0056945 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5c8f81e8cc2e4c76da4bf350aa554e7e DependenciesID=853bffe3476a119b1295b4499db5690b StaticDependenciesID=0c0827e6f29286f7a9431c624c888696 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/PInvoke/AchievementManager.cs
+  importAddress: Guid(48dde3a3db1ee4107863f97ebeedbb1e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/PInvoke/AchievementManager.cs using Guid(48dde3a3db1ee4107863f97ebeedbb1e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '18ff84948bf04629c22cdd47d9f89407') in 0.0053495 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=06674dff94da6853982a5e27d9e94311 DependenciesID=52010033dfb4bc04e12929180fb190b7 StaticDependenciesID=b60d91b50d4fc94f6f3b59b1517e3e94 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/PInvoke/TurnBasedManager.cs
+  importAddress: Guid(bd4fb8044286d439196d210ea5d6a6f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/PInvoke/TurnBasedManager.cs using Guid(bd4fb8044286d439196d210ea5d6a6f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6f793fd551f77bc20c8f7436ec6971c4') in 0.0053943 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=201fb21857eeb838d0113ed72359ab33 DependenciesID=619dbe181343bc865c94942c25d0a9b9 StaticDependenciesID=07b8fcab29974b21c61378b54d0f7015 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/LeanTween/Examples/Models/Materials/LMaterial.mat
+  importAddress: Guid(02a8bb137b3dc465e834a60da68b0faa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Models/Materials/LMaterial.mat using Guid(02a8bb137b3dc465e834a60da68b0faa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8479d2dcb96273233b62f32927902736') in 0.0085725 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3417bd5e3a9430d82f36d81d9d080d7b DependenciesID=1e8425f42326eda6d51eba5398531081 StaticDependenciesID=f0f80ee621e4900cf964c2dfa63f30ab 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/LeanTween/4.6_Examples/4.6_Examples/Materials/Futuro_SineWave.psd
+  importAddress: Guid(d835741a3c4a14a0aa5f7536c46456c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/4.6_Examples/4.6_Examples/Materials/Futuro_SineWave.psd using Guid(d835741a3c4a14a0aa5f7536c46456c4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '750c6f54e9d16773423053832a90a132') in 0.0153403 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=02af002b337e5a5db3a2a4484c2d6681 DependenciesID=74b2a2d740a2a3d4551ec5b82cff0099 StaticDependenciesID=69265aa4b50cdbefb84927c748181b0b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/PInvoke/ParticipantResults.cs
+  importAddress: Guid(87a7e789d7a864a909d740512d07b183) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/PInvoke/ParticipantResults.cs using Guid(87a7e789d7a864a909d740512d07b183) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8d1bb9cc862ccb6f77f182bdea8a119a') in 0.005361 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9f80a76fa1e82f73f9e91befa0d9a979 DependenciesID=8adc9fdf01f82e99a5b2da485fc5d84b StaticDependenciesID=400ca6648383737fc594cf32e5b3d73b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Plugins/Android/MainLibProj/libs/play-games-plugin-support.jar
+  importAddress: Guid(09cab4db56b584b7eb08fe468aa472ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Plugins/Android/MainLibProj/libs/play-games-plugin-support.jar using Guid(09cab4db56b584b7eb08fe468aa472ae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5f2b3e66a41fe1e2004e9dfaa69344ff') in 0.0060521 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=317ca908244e208747cedec0dc3f9a29 DependenciesID=2eb09d21902fc167b6880bdfd3beaf0e StaticDependenciesID=5e85385309b5c7a1cde433caa4590d75 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/PInvoke/NativeScorePageToken.cs
+  importAddress: Guid(27acfd8c385f5466c9cc287797cafefd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/PInvoke/NativeScorePageToken.cs using Guid(27acfd8c385f5466c9cc287797cafefd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e29491a58c763d976a18a4e9c3014b04') in 0.0047671 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c7f85509bd2d4c8a88b3442fe118ad3f DependenciesID=5aed07a9bd8e974c2876944af015f35d StaticDependenciesID=374d96d13eaf7ffad23035a4bf7be19b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/LeanTween/Examples/Models/Materials/Material_001.mat
+  importAddress: Guid(d9041dec3e4f243ad92eacfec2f65378) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Models/Materials/Material_001.mat using Guid(d9041dec3e4f243ad92eacfec2f65378) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1c79d63a16d3df0e58efefd28b54e44d') in 0.0067426 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e20bef317d3c6ad041c409719d18ae85 DependenciesID=b8cbd33a41d71d2138bec6d6d6ffe229 StaticDependenciesID=21a4161900584c776a3793e8b2ed5bd9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/Cwrapper/TurnBasedMatchConfigBuilder.cs
+  importAddress: Guid(710c897abc9bc4f9a87525208ed55c6d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/Cwrapper/TurnBasedMatchConfigBuilder.cs using Guid(710c897abc9bc4f9a87525208ed55c6d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '72e01cc1a262d27e3e78664e36673693') in 0.0051163 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=71d8567431b748ffb4295250406b06fc DependenciesID=4d5b28393dccd95726311b6809f599a2 StaticDependenciesID=256c82b1aabf342fe928bfb6194fa626 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/GooglePlayGames/Platforms/Android/Gms/Games/Stats/PlayerStatsObject.cs
+  importAddress: Guid(93a3f4625b2094819a9fd01fc97f6bbe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Android/Gms/Games/Stats/PlayerStatsObject.cs using Guid(93a3f4625b2094819a9fd01fc97f6bbe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2ebd13ad86badef0e986ddf4ae1cdcea') in 0.0054725 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5555952132e352c5841a08714de156a2 DependenciesID=8a4ea524a2738bf86d5d3343abed676e StaticDependenciesID=def178f4e452fd68eb7209f7563bce1b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/LeanTween/Examples/Models/Materials/SubTitleText.mat
+  importAddress: Guid(33b82a22301d648c5afa1a682a259e5d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/LeanTween/Examples/Models/Materials/SubTitleText.mat using Guid(33b82a22301d648c5afa1a682a259e5d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ed038b331c18b74df691bc56fe980d50') in 0.0072708 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7212a848aa9f2a72d0b3f3425ad598fd DependenciesID=eeb77f8662f3e2789a65ea30838f21a7 StaticDependenciesID=10dd604092a0661205b9c5d270f55d74 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/PInvoke/NativeScorePage.cs
+  importAddress: Guid(5ef3f7db311d64eb0bfeb347f12950c5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/PInvoke/NativeScorePage.cs using Guid(5ef3f7db311d64eb0bfeb347f12950c5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ffb4ecdabd4933091ea715967f485011') in 0.0047223 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=af7baeec9a161692e9219442f6f0bffe DependenciesID=4c5c5b27987bb05aad6f43019fb2be10 StaticDependenciesID=c86cff6abdb12b80980fe3d1f6c53d6e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/GooglePlayGames/Platforms/Native/PInvoke/NativeSnapshotMetadataChange.cs
+  importAddress: Guid(b5442649d0c1648958bc938ed2769b8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/GooglePlayGames/Platforms/Native/PInvoke/NativeSnapshotMetadataChange.cs using Guid(b5442649d0c1648958bc938ed2769b8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '924620c57aebf144e7f0d440922704a4') in 0.0051683 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8d9daa66830de7e2c80938527a1d39d3 DependenciesID=c44a36ab8ce7e37937a811b68ce2b2d5 StaticDependenciesID=06ff0630aca73c017a7a829c5646a371 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
